@@ -18,3 +18,33 @@ Questions:
 
     4. Now users should be able to add friends. Implement the `User.add_friend()` method to allow users to add friends.
     5. Now modify the methods involved in rendering the feed to also show when user's added each other as friends.
+
+# MiniVenmo Challenge
+
+Simple Python implementation of a mini Venmo-like payment system.
+
+## Prerequisites
+
+- Python 3.10 or newer installed  
+  Download: https://www.python.org/downloads/
+
+Verify installation:
+
+```bash
+python3 --version
+```
+
+## Run application
+From the project root:
+
+```bash
+python3 main.py
+```
+
+## Run unit tests
+
+From the project root
+
+```bash
+python3 -m unittest -v
+```
